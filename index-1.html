@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="The official website of Minister Steve Starry — Gospel Music Minister, worshipper and lover of God's Word." />
+  <meta name="theme-color" content="#101014" />
+  <title>Minister Steve Starry | Gospel Music Minister</title>
+  <style>
+    :root{--bg:#101014;--panel:#19191f;--gold:#d8b56d;--cream:#f6f0e5;--muted:#c1bbc0;--line:rgba(216,181,109,.24)}
+    *{box-sizing:border-box} html{scroll-behavior:smooth} body{margin:0;background:var(--bg);color:var(--cream);font-family:Arial,Helvetica,sans-serif;line-height:1.65}
+    a{color:inherit;text-decoration:none} .wrap{width:min(1160px,92%);margin:auto}
+    header{position:absolute;z-index:5;top:0;left:0;width:100%;border-bottom:1px solid rgba(255,255,255,.12)}
+    nav{min-height:82px;display:flex;align-items:center;justify-content:space-between;gap:24px}.brand{font-family:Georgia,serif;font-size:20px;letter-spacing:1.5px;font-weight:bold}.brand span{color:var(--gold)}
+    .navlinks{display:flex;gap:27px;font-size:13px;color:#eee}.navlinks a:hover{color:var(--gold)}
+    .hero{min-height:760px;display:flex;align-items:center;position:relative;overflow:hidden;background:linear-gradient(90deg,rgba(12,12,16,.98) 0%,rgba(12,12,16,.86) 40%,rgba(12,12,16,.15) 100%),url('assets/minister-steve-starry.jpg') center 35%/cover no-repeat}
+    .hero:after{content:"";position:absolute;inset:auto 0 0;height:150px;background:linear-gradient(transparent,var(--bg))}.hero-content{position:relative;z-index:1;padding-top:90px;max-width:610px}
+    .eyebrow{color:var(--gold);font-size:12px;letter-spacing:4px;text-transform:uppercase;font-weight:bold}.hero h1{font: bold clamp(44px,7vw,82px)/1.03 Georgia,serif;margin:18px 0}.hero h1 span{color:var(--gold)}
+    .hero p{font-size:18px;color:#e0dce0;max-width:510px;margin:0 0 30px}.buttons{display:flex;gap:13px;flex-wrap:wrap}.btn{padding:13px 22px;border:1px solid var(--gold);border-radius:3px;font-weight:bold;font-size:13px;letter-spacing:.5px;display:inline-block}.btn.primary{background:var(--gold);color:#17130c}.btn:hover{transform:translateY(-2px);filter:brightness(1.08)}
+    section{padding:92px 0}.section-kicker{color:var(--gold);font-size:11px;letter-spacing:3px;text-transform:uppercase;font-weight:bold}.section-title{font: bold clamp(32px,4vw,48px)/1.15 Georgia,serif;margin:12px 0 25px}.about-grid{display:grid;grid-template-columns:1fr 1.15fr;gap:65px;align-items:center}.about-photo{height:520px;border-radius:4px;overflow:hidden;border:1px solid var(--line);background:url('assets/minister-steve-starry.jpg') center 25%/cover no-repeat}.about-copy p{color:var(--muted);margin:0 0 16px}.highlight{color:var(--gold)}
+    .quote{background:linear-gradient(120deg,#201d19,#17171d);border-top:1px solid var(--line);border-bottom:1px solid var(--line);text-align:center;padding:65px 20px}.quote blockquote{font:italic clamp(23px,3vw,34px)/1.4 Georgia,serif;max-width:850px;margin:0 auto 15px}.quote small{color:var(--gold);letter-spacing:2px;text-transform:uppercase}
+    .music{background:#15151b}.cards{display:grid;grid-template-columns:repeat(2,1fr);gap:20px;margin-top:32px}.card{padding:30px;background:var(--panel);border:1px solid var(--line);border-radius:4px}.card h3{font:24px Georgia,serif;margin:0 0 8px}.card p{color:var(--muted);margin:0 0 20px;font-size:14px}.text-link{color:var(--gold);font-size:13px;font-weight:bold;letter-spacing:1px;text-transform:uppercase}
+    .ministry-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:30px}.ministry-item{padding:25px;border-left:2px solid var(--gold);background:#17171c}.ministry-item h3{font:21px Georgia,serif;margin:0 0 8px}.ministry-item p{font-size:14px;color:var(--muted);margin:0}
+    .connect{text-align:center;background:linear-gradient(rgba(12,12,16,.88),rgba(12,12,16,.94)),url('assets/minister-steve-starry.jpg') center 35%/cover fixed}.connect p{color:var(--muted);max-width:600px;margin:0 auto 28px}.socials{display:flex;justify-content:center;gap:12px;flex-wrap:wrap;margin-top:28px}.socials a{border:1px solid rgba(255,255,255,.2);padding:10px 15px;border-radius:3px;font-size:13px}.socials a:hover{border-color:var(--gold);color:var(--gold)}
+    footer{padding:27px 0;border-top:1px solid var(--line);color:#aaa;font-size:12px}.footer-inner{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}footer strong{color:var(--gold)}
+    @media(max-width:760px){.navlinks{gap:12px;font-size:11px}.brand{font-size:16px}.hero{min-height:700px;background-position:58% center;background-image:linear-gradient(90deg,rgba(12,12,16,.94),rgba(12,12,16,.58)),url('assets/minister-steve-starry.jpg')}.hero-content{padding-top:110px}.about-grid{grid-template-columns:1fr;gap:30px}.about-photo{height:420px;order:2}.cards,.ministry-grid{grid-template-columns:1fr}section{padding:68px 0}}
+    @media(max-width:430px){nav{align-items:flex-start;padding:17px 0;flex-direction:column;gap:8px}.navlinks{width:100%;justify-content:space-between}.hero h1{font-size:47px}}
+  </style>
+</head>
+<body>
+<header><div class="wrap"><nav>
+  <a class="brand" href="#home">STEVE <span>STARRY</span></a>
+  <div class="navlinks"><a href="#about">Biography</a><a href="#music">Music</a><a href="#ministry">Ministry</a><a href="#connect">Connect</a></div>
+</nav></div></header>
+<main>
+  <section class="hero" id="home"><div class="wrap"><div class="hero-content">
+    <div class="eyebrow">Gospel Music Minister · Worshipper</div>
+    <h1>MINISTER<br/><span>STEVE STARRY</span></h1>
+    <p>Raising hearts to God through worship and music. A life committed to sharing the Gospel of Jesus Christ.</p>
+    <div class="buttons"><a class="btn primary" href="#music">EXPLORE MY MUSIC</a><a class="btn" href="https://wa.me/2347030244258" target="_blank" rel="noopener">BOOK / CONTACT</a></div>
+  </div></div></section>
+
+  <section id="about"><div class="wrap about-grid">
+    <div class="about-photo" role="img" aria-label="Minister Steve Starry worshipping with hands raised"></div>
+    <div class="about-copy"><div class="section-kicker">The man behind the music</div><h2 class="section-title">A journey of faith, music and purpose.</h2>
+      <p><strong>Minister Steve Starry</strong>, whose legal name is <strong>Stephen Uzoma Ofor</strong>, is a Nigerian Gospel Music Minister, worshipper of the living God, and lover of God's Word. He hails from Akumazi-Umuocha, Ika North East, Delta State, Nigeria.</p>
+      <p>His musical journey began in the church choir before he ventured into secular music as a member of Harmonious Boiz, which later became the duo <strong>HARMONIOUS</strong>. He established his own recording studio, then known as Oneness Vibration Studios, and personally recorded much of the group's music.</p>
+      <p>The group received a recording contract offer from Talent2k, an entertainment company based in Arizona, USA, following a review and recommendation. Although the contract was not completed, the experience became an important milestone in his musical journey.</p>
+      <p>After facing personal and financial challenges, he believes God redirected his musical passion towards Gospel Music Ministry. Today, he is committed to glorifying God, encouraging believers and sharing the Gospel through music and worship.</p>
+      <p>His recording establishment is now known as <span class="highlight"><strong>Altar Sounds Records</strong></span>. He is also a Certified Economist, having obtained a certification from the International Business Management Institute (IBMI), Berlin, Germany.</p>
+      <p>He married his wife, Christy, in 2016, and they are blessed with two sons, Silver and Caleb.</p>
+    </div>
+  </div></section>
+
+  <div class="quote"><blockquote>“My mission is to minister Christ through music, touch lives through worship, and make the Gospel of Jesus Christ known to the world.”</blockquote><small>Minister Steve Starry</small></div>
+
+  <section class="music" id="music"><div class="wrap"><div class="section-kicker">Listen and be lifted</div><h2 class="section-title">Music & Releases</h2><p style="color:var(--muted);max-width:650px">Discover worship sounds and Gospel songs from Minister Steve Starry. Listen on your preferred platform.</p>
+    <div class="cards">
+      <div class="card"><h3>Spotify</h3><p>Stream music by Minister Steve Starry on Spotify.</p><a class="text-link" href="https://open.spotify.com/user/31o2rqhsbc5jtknfbdtjj233oaby" target="_blank" rel="noopener">Listen on Spotify ↗</a></div>
+      <div class="card"><h3>Audiomack</h3><p>Listen to releases and follow the artist on Audiomack.</p><a class="text-link" href="https://audiomack.com/stevestarry" target="_blank" rel="noopener">Listen on Audiomack ↗</a></div>
+    </div>
+  </div></section>
+
+  <section id="ministry"><div class="wrap"><div class="section-kicker">Beyond the songs</div><h2 class="section-title">The heart of the ministry</h2>
+    <div class="ministry-grid">
+      <div class="ministry-item"><h3>Worship</h3><p>Leading hearts into sincere worship and a deeper awareness of God's presence.</p></div>
+      <div class="ministry-item"><h3>The Word</h3><p>Encouraging faith and spiritual growth through the message of Jesus Christ.</p></div>
+      <div class="ministry-item"><h3>Altar Sounds Records</h3><p>A music and recording platform dedicated to creating music that glorifies God.</p></div>
+    </div>
+  </div></section>
+
+  <section class="connect" id="connect"><div class="wrap"><div class="section-kicker">Stay connected</div><h2 class="section-title">Let's connect</h2><p>For ministry invitations, music enquiries, collaborations and messages, connect with Minister Steve Starry through the official channels below.</p>
+    <div class="buttons" style="justify-content:center"><a class="btn primary" href="https://wa.me/2347030244258" target="_blank" rel="noopener">WHATSAPP: +234 703 024 4258</a></div>
+    <div class="socials">
+      <a href="https://www.facebook.com/m.stevestarry" target="_blank" rel="noopener">Facebook</a>
+      <a href="https://www.instagram.com/stevestarry1" target="_blank" rel="noopener">Instagram</a>
+      <a href="https://www.tiktok.com/@ministerstevestarry" target="_blank" rel="noopener">TikTok</a>
+      <a href="https://youtube.com/@ministerstevestarry" target="_blank" rel="noopener">YouTube</a>
+      <a href="https://x.com/stevestarry" target="_blank" rel="noopener">X</a>
+    </div>
+  </div></section>
+</main>
+<footer><div class="wrap footer-inner"><span>© <span id="year"></span> <strong>Minister Steve Starry</strong>. All rights reserved.</span><span>Gospel Music Minister · Altar Sounds Records</span></div></footer>
+<script>document.getElementById('year').textContent=new Date().getFullYear();</script>
+</body></html>
