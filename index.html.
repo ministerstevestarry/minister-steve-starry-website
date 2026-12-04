@@ -97,3 +97,79 @@ For ministry invitations, music enquiries, collaborations and messages, connect 
  
     
  ©  **Minister Steve Starry**. All rights reserved. Gospel Music Minister · Altar Sounds Records
+
+<!-- STEVE STARRY ADMIN DASHBOARD -->
+
+<section id="admin-dashboard" style="display:none; padding:30px; background:#101827; color:white; min-height:100vh; font-family:Arial,sans-serif;">
+
+  <h1>MINISTER STEVE STARRY</h1>
+  <h2>Website Admin Dashboard</h2>
+  <p>Manage your Gospel Music Ministry website.</p>
+
+  <div style="display:grid; gap:15px; max-width:600px;">
+
+    <button onclick="showAdminSection('biography')">Edit Biography</button>
+
+    <button onclick="showAdminSection('music')">Manage Music Releases</button>
+
+    <button onclick="showAdminSection('words')">Words for Today</button>
+
+    <button onclick="showAdminSection('events')">Manage Events</button>
+
+    <button onclick="showAdminSection('messages')">View Messages</button>
+
+  </div>
+
+  <div id="admin-content" style="margin-top:30px;"></div>
+
+</section>
+
+<script>
+function showAdminSection(section) {
+
+  const content = document.getElementById("admin-content");
+
+  const sections = {
+
+    biography: `
+      <h2>Edit Biography</h2>
+      <textarea placeholder="Enter biography" style="width:100%;height:150px"></textarea>
+      <button>Save Biography</button>
+    `,
+
+    music: `
+      <h2>Music Releases</h2>
+      <input placeholder="Song title">
+      <br><br>
+      <input placeholder="Music link">
+      <br><br>
+      <button>Add Music</button>
+    `,
+
+    words: `
+      <h2>Words for Today</h2>
+      <input placeholder="Bible verse">
+      <br><br>
+      <textarea placeholder="Enter message" style="width:100%;height:120px"></textarea>
+      <button>Publish</button>
+    `,
+
+    events: `
+      <h2>Events</h2>
+      <input placeholder="Event title">
+      <br><br>
+      <input placeholder="Event date">
+      <br><br>
+      <button>Add Event</button>
+    `,
+
+    messages: `
+      <h2>Messages</h2>
+      <p>Messages will appear here after database connection.</p>
+    `
+  };
+
+  content.innerHTML = sections[section];
+}
+</script>
+
