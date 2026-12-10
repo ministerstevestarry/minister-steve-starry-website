@@ -1,13 +1,129 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Steve Starry Website Test</title>
+<title>Minister Steve Starry | Official Website</title>
+<meta name="description" content="Official website of Minister Steve Starry, Nigerian Gospel Music Minister, worshipper and founder of Altar Sounds Records.">
+<style>
+*{box-sizing:border-box;scroll-behavior:smooth}
+body{margin:0;background:#10131c;color:#fff;font-family:Arial,sans-serif;line-height:1.7}
+header{background:#080b12;padding:20px;text-align:center;position:sticky;top:0;z-index:10}
+header h2{color:#e5bd70;margin:0}
+nav{display:flex;justify-content:center;flex-wrap:wrap;gap:18px;margin-top:12px}
+nav a{color:white;text-decoration:none;font-size:14px}
+nav a:hover{color:#e5bd70}
+.hero{padding:100px 20px;text-align:center;background:linear-gradient(135deg,#202b43,#10131c)}
+.hero h1{font-size:clamp(38px,7vw,65px);color:#e5bd70;margin:0}
+.hero p{font-size:18px;max-width:650px;margin:15px auto 25px}
+section{padding:65px 20px;max-width:1000px;margin:auto}
+h2{color:#e5bd70;text-align:center;font-size:30px}
+.card{background:#1c2332;padding:25px;border-radius:14px;margin:15px 0}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px}
+.btn{display:inline-block;background:#e5bd70;color:#111;padding:12px 22px;border-radius:7px;text-decoration:none;font-weight:bold;margin:6px}
+.btn:hover{background:#fff}
+a{color:#e5bd70}
+.social{display:flex;flex-wrap:wrap;justify-content:center;gap:12px}
+footer{text-align:center;background:#080b12;padding:30px;color:#aaa}
+</style>
 </head>
-<body style="background:#111;color:white;text-align:center;padding:60px 20px;font-family:Arial;">
-<h1>STEVE STARRY</h1>
-<h2>Website Is Working!</h2>
-<p>Gospel Music Minister | Worshipper</p>
+<body>
+
+<header>
+<h2>STEVE STARRY</h2>
+<nav>
+<a href="#home">Home</a>
+<a href="#about">Biography</a>
+<a href="#music">Music</a>
+<a href="#ministry">Ministry</a>
+<a href="#reviews">Google Reviews</a>
+<a href="#contact">Contact</a>
+</nav>
+</header>
+
+<main>
+<div class="hero" id="home">
+<h1>MINISTER STEVE STARRY</h1>
+<p>Gospel Music Minister · Worshipper · Creative Entrepreneur</p>
+<p>Raising hearts to God through worship and music. A life committed to sharing the Gospel of Jesus Christ.</p>
+<a class="btn" href="#music">Explore My Music</a>
+<a class="btn" href="https://wa.me/2347030244258">Contact Me</a>
+</div>
+
+<section id="about">
+<h2>The Man Behind the Music</h2>
+<div class="card">
+<p>Minister Steve Starry, whose legal name is Stephen Uzoma Ofor, is a Nigerian Gospel Music Minister, worshipper of the living God and lover of God's Word.</p>
+<p>His musical journey began in the church choir before developing into a deeper calling to use music as a tool for worship, encouragement and the proclamation of the Gospel of Christ Jesus.</p>
+<p>He is a Certified Economist and the founder of Altar Sounds Records.</p>
+<p>His passion is to raise hearts to God through spirit-filled music and ministry.</p>
+</div>
+</section>
+
+<section id="music">
+<h2>Music & Releases</h2>
+<div class="grid">
+<div class="card">
+<h3>MY REDEEMER</h3>
+<p>Featuring Sister Felicia and Minister Steve Starry. Produced by KinzBeat.</p>
+<a href="https://audiomack.com/stevestarry" class="btn">Listen</a>
+</div>
+<div class="card">
+<h3>WAIT FOR HIM</h3>
+<p>Upcoming release — 20 January 2027.</p>
+<a href="https://youtube.com/@ministerstevestarry" class="btn">YouTube</a>
+</div>
+<div class="card">
+<h3>More Music</h3>
+<p>Discover more gospel music and releases.</p>
+<a href="https://audiomack.com/stevestarry" class="btn">Audiomack</a>
+<a href="https://youtube.com/@ministerstevestarry" class="btn">YouTube</a>
+</div>
+</div>
+</section>
+
+<section id="ministry">
+<h2>Ministry & Mission</h2>
+<div class="card">
+<p>My heart is to worship God, proclaim the Gospel of Jesus Christ and encourage people to grow in faith through music, prayer and the Word of God.</p>
+<p>Through Altar Sounds Records, I seek to support music that glorifies God and blesses lives.</p>
+</div>
+</section>
+
+<section id="reviews">
+<h2>Google Reviews</h2>
+<div class="card" style="text-align:center">
+<p>Your feedback and encouragement mean a lot. Visit my Google Business Profile to read reviews or share your experience.</p>
+<a class="btn" href="https://share.google/PTYEraKMkADKkMc75" target="_blank" rel="noopener">Read & Leave a Google Review</a>
+</div>
+</section>
+
+<section id="contact">
+<h2>Connect With Me</h2>
+<div class="card" style="text-align:center">
+<p>For ministry invitations, collaborations and enquiries:</p>
+<p><a href="mailto:altarsoundrecords@gmail.com">altarsoundrecords@gmail.com</a></p>
+<p><a href="https://wa.me/2347030244258">WhatsApp: +234 703 024 4258</a></p>
+<div class="social">
+<a class="btn" href="https://www.facebook.com/m.stevestarry">Facebook</a>
+<a class="btn" href="https://www.instagram.com/stevestarry1/">Instagram</a>
+<a class="btn" href="https://www.tiktok.com/@ministerstevestarry">TikTok</a>
+<a class="btn" href="https://youtube.com/@ministerstevestarry">YouTube</a>
+<a class="btn" href="https://audiomack.com/stevestarry">Audiomack</a>
+<a class="btn" href="https://x.com/stevestarry">X</a>
+</div>
+</div>
+</section>
+
+</main>
+
+<footer>
+<p>STEVE STARRY | Gospel Music Minister</p>
+<p>Founder, Altar Sounds Records</p>
+<p>© 2026 Minister Steve Starry. All rights reserved.</p>
+<a href="admin.html">Admin Dashboard</a>
+</footer>
+
 </body>
 </html>
