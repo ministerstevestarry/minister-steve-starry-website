@@ -1,118 +1,79 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Minister Steve Starry | Gospel Music Minister</title>
-<meta name="description" content="Official website of Minister Steve Starry, Gospel Music Minister, worshipper and lover of God's Word.">
+<title>Minister Steve Starry | Official Website</title>
+<meta name="description" content="Official website of Minister Steve Starry, Gospel Music Minister, worshipper and founder of Altar Sounds Records.">
 <style>
-*{box-sizing:border-box;margin:0;padding:0}
-body{font-family:Arial,sans-serif;background:#fff;color:#222;line-height:1.7}
-header{background:#10172b;color:white;text-align:center;padding:35px 15px}
-header h1{font-size:32px;color:#f5c542}
-header p{font-size:15px}
-nav{background:#202b46;padding:15px;text-align:center}
-nav a{color:white;text-decoration:none;margin:0 10px;font-weight:bold}
-.hero{background:linear-gradient(135deg,#10172b,#34466d);color:white;text-align:center;padding:90px 20px}
-.hero h2{font-size:36px;color:#f5c542}
-.hero p{font-size:18px;margin:15px 0}
-.btn{display:inline-block;background:#f5c542;color:#10172b;padding:12px 22px;margin:10px;text-decoration:none;border-radius:5px;font-weight:bold}
-section{padding:55px 20px;max-width:1000px;margin:auto}
-h2{color:#172443;margin-bottom:20px;text-align:center}
-section p{margin-bottom:15px}
-.card{background:#f4f5f8;padding:25px;border-radius:10px;margin:15px 0}
-footer{background:#10172b;color:white;text-align:center;padding:30px 15px}
-footer a{color:#f5c542;text-decoration:none}
+*{box-sizing:border-box}
+body{margin:0;font-family:Arial,sans-serif;background:#10101b;color:white;line-height:1.7}
+header{background:#191929;padding:20px;text-align:center}
+header h2{color:#e8bd69;margin:0}
+nav{margin-top:12px}
+nav a{color:white;text-decoration:none;margin:8px;font-size:14px}
+.hero{text-align:center;padding:85px 20px;background:linear-gradient(135deg,#25203c,#10101b)}
+.hero h1{font-size:38px;color:#e8bd69}
+.hero p{max-width:650px;margin:15px auto}
+.btn{display:inline-block;background:#d9ad5b;color:#17121a;padding:12px 22px;text-decoration:none;border-radius:6px;margin:8px;font-weight:bold}
+section{padding:45px 22px;max-width:900px;margin:auto}
+h2{color:#e8bd69}
+footer{text-align:center;padding:25px;background:#191929;color:#ccc}
 </style>
 </head>
 <body>
-
 <header>
-<h1>MINISTER STEVE STARRY</h1>
-<p>Gospel Music Minister | Worshipper | Lover of God's Word</p>
-</header>
-
+<h2>STEVE STARRY</h2>
+<p>Gospel Music Minister | Worshipper</p>
 <nav>
-<a href="#home">Home</a>
-<a href="#biography">Biography</a>
+<a href="#about">Biography</a>
 <a href="#music">Music</a>
 <a href="#ministry">Ministry</a>
 <a href="#contact">Contact</a>
 </nav>
+</header>
 
-<div class="hero" id="home">
-<h2>STEVE STARRY</h2>
-<p>Raising hearts to God through worship and music.</p>
-<p>A life committed to sharing the Gospel of Jesus Christ.</p>
-<a class="btn" href="#music">EXPLORE MY MUSIC</a>
-<a class="btn" href="https://wa.me/2347030244258">BOOK / CONTACT</a>
+<div class="hero">
+<h1>MINISTER STEVE STARRY</h1>
+<p>Raising hearts to God through worship and music. A life committed to sharing the Gospel of Jesus Christ.</p>
+<a class="btn" href="#music">Explore My Music</a>
+<a class="btn" href="https://wa.me/2347030244258">Contact Me</a>
 </div>
 
-<section id="biography">
-<h2>The Man Behind the Music</h2>
-<div class="card">
-<p>Minister Steve Starry, whose legal name is Stephen Uzoma Ofor, is a Gospel Music Minister, worshipper and lover of God's Word.</p>
-<p>His musical journey began in the church choir before he ventured into secular music as a member of Harmonious Boiz, which later became the duo HARMONIOUS.</p>
-<p>Through music, recording and production, he developed a passion for using his gifts to glorify God. His journey eventually took a new direction into Christian Gospel music ministry.</p>
-<p>Today, his passion is to raise hearts to God through worship, music and the undiluted Gospel of Jesus Christ.</p>
-</div>
+<section id="about">
+<h2>About Minister Steve Starry</h2>
+<p>Stephen Uzoma Ofor, popularly known as Minister Steve Starry, is a Nigerian Gospel Music Minister, worshipper of the living God and lover of God's Word.</p>
+<p>His passion is to raise hearts to God through worship, music and the message of Jesus Christ. He is also a Certified Economist and the founder of Altar Sounds Records.</p>
 </section>
 
 <section id="music">
-<h2>My Music</h2>
-<div class="card">
-<h3>WAIT FOR HIM</h3>
-<p>A soul-lifting message of faith, hope and encouragement while waiting upon the Lord.</p>
-</div>
-<div class="card">
-<h3>OBI KWAKWASO (GAME OVER)</h3>
-<p>Music by Minister Steve Starry.</p>
-</div>
-<div class="card">
-<h3>MY REDEEMER</h3>
-<p>A song of faith and gratitude to God.</p>
-</div>
+<h2>Music & Releases</h2>
+<p>Experience spirit-lifting gospel music from Minister Steve Starry.</p>
+<p><strong>Featured releases:</strong> My Redeemer, Only My Redeemer, Joy Overflow, This Manner of God, My Awesome God and Angelic Anthem.</p>
+<a class="btn" href="https://audiomack.com/stevestarry">Listen on Audiomack</a>
+<a class="btn" href="https://youtube.com/@ministerstevestarry">Watch on YouTube</a>
 </section>
 
 <section id="ministry">
-<h2>My Ministry</h2>
-<p>My calling is to share the love of Jesus Christ through Gospel music, worship, prayer and the Word of God.</p>
-<div class="card">
-<h3>ALTAR SOUNDS RECORDS</h3>
-<p>Music production and recording dedicated to creating sounds that glorify God.</p>
-</div>
+<h2>Ministry & Vision</h2>
+<p>Committed to spreading the Gospel of Christ Jesus through worship, music, encouragement and service to humanity.</p>
+<p><strong>Altar Sounds Records</strong></p>
 </section>
 
 <section id="contact">
 <h2>Connect With Me</h2>
-<p>For invitations, ministrations, music enquiries and collaborations, please get in touch.</p>
-<a class="btn" href="https://wa.me/2347030244258">CONTACT ON WHATSAPP</a>
-<p>Email: starrystepup2top@gmail.com</p>
-<p>Facebook: Minister Steve Starry</p>
+<p>Email: altarsoundrecords@gmail.com</p>
+<a class="btn" href="https://wa.me/2347030244258">WhatsApp</a>
+<a class="btn" href="https://www.facebook.com/m.stevestarry">Facebook</a>
+<a class="btn" href="https://www.instagram.com/stevestarry1/">Instagram</a>
+<a class="btn" href="https://www.tiktok.com/@ministerstevestarry">TikTok</a>
+<a class="btn" href="https://youtube.com/@ministerstevestarry">YouTube</a>
 </section>
 
 <footer>
-<p>© 2026 Minister Steve Starry. All Rights Reserved.</p>
-<p>Raising Hearts to God Through Worship and Music.</p>
+<p>© 2026 Minister Steve Starry | Altar Sounds Records</p>
+<p>All rights reserved.</p>
 </footer>
-<div style="text-align:center; padding:25px;">
-  <h3>Enjoyed connecting with Minister Steve Starry?</h3>
-  <p>Your review and support mean a lot to us.</p>
-  <a href="https://g.page/r/CXq8sRKrA2R5EBM/review"
-     target="_blank"
-     style="background:#d4af37; color:#000; padding:12px 22px; text-decoration:none; border-radius:6px;">
-     Leave a Google Review
-  </a>
-</div>
-<a href="https://g.page/r/CXq8sRKrA2R5EBM/review"
-target="_blank"
-style="display:block; background:#4285F4; color:white;
-padding:15px; text-align:center; border-radius:8px;
-text-decoration:none; font-weight:bold; margin:20px;">
-⭐ LEAVE US A GOOGLE REVIEW
-</a>
-<a href="admin.html" style="position:fixed;bottom:15px;right:15px;background:#111;color:white;padding:12px 18px;border-radius:8px;text-decoration:none;z-index:9999;">
-Admin Login
-</a>
 </body>
 </html>
