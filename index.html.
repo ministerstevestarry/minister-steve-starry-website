@@ -1,79 +1,13 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Minister Steve Starry | Official Website</title>
-<meta name="description" content="Official website of Minister Steve Starry, Gospel Music Minister, worshipper and founder of Altar Sounds Records.">
-<style>
-*{box-sizing:border-box}
-body{margin:0;font-family:Arial,sans-serif;background:#10101b;color:white;line-height:1.7}
-header{background:#191929;padding:20px;text-align:center}
-header h2{color:#e8bd69;margin:0}
-nav{margin-top:12px}
-nav a{color:white;text-decoration:none;margin:8px;font-size:14px}
-.hero{text-align:center;padding:85px 20px;background:linear-gradient(135deg,#25203c,#10101b)}
-.hero h1{font-size:38px;color:#e8bd69}
-.hero p{max-width:650px;margin:15px auto}
-.btn{display:inline-block;background:#d9ad5b;color:#17121a;padding:12px 22px;text-decoration:none;border-radius:6px;margin:8px;font-weight:bold}
-section{padding:45px 22px;max-width:900px;margin:auto}
-h2{color:#e8bd69}
-footer{text-align:center;padding:25px;background:#191929;color:#ccc}
-</style>
+<title>Steve Starry Website Test</title>
 </head>
-<body>
-<header>
-<h2>STEVE STARRY</h2>
+<body style="background:#111;color:white;text-align:center;padding:60px 20px;font-family:Arial;">
+<h1>STEVE STARRY</h1>
+<h2>Website Is Working!</h2>
 <p>Gospel Music Minister | Worshipper</p>
-<nav>
-<a href="#about">Biography</a>
-<a href="#music">Music</a>
-<a href="#ministry">Ministry</a>
-<a href="#contact">Contact</a>
-</nav>
-</header>
-
-<div class="hero">
-<h1>MINISTER STEVE STARRY</h1>
-<p>Raising hearts to God through worship and music. A life committed to sharing the Gospel of Jesus Christ.</p>
-<a class="btn" href="#music">Explore My Music</a>
-<a class="btn" href="https://wa.me/2347030244258">Contact Me</a>
-</div>
-
-<section id="about">
-<h2>About Minister Steve Starry</h2>
-<p>Stephen Uzoma Ofor, popularly known as Minister Steve Starry, is a Nigerian Gospel Music Minister, worshipper of the living God and lover of God's Word.</p>
-<p>His passion is to raise hearts to God through worship, music and the message of Jesus Christ. He is also a Certified Economist and the founder of Altar Sounds Records.</p>
-</section>
-
-<section id="music">
-<h2>Music & Releases</h2>
-<p>Experience spirit-lifting gospel music from Minister Steve Starry.</p>
-<p><strong>Featured releases:</strong> My Redeemer, Only My Redeemer, Joy Overflow, This Manner of God, My Awesome God and Angelic Anthem.</p>
-<a class="btn" href="https://audiomack.com/stevestarry">Listen on Audiomack</a>
-<a class="btn" href="https://youtube.com/@ministerstevestarry">Watch on YouTube</a>
-</section>
-
-<section id="ministry">
-<h2>Ministry & Vision</h2>
-<p>Committed to spreading the Gospel of Christ Jesus through worship, music, encouragement and service to humanity.</p>
-<p><strong>Altar Sounds Records</strong></p>
-</section>
-
-<section id="contact">
-<h2>Connect With Me</h2>
-<p>Email: altarsoundrecords@gmail.com</p>
-<a class="btn" href="https://wa.me/2347030244258">WhatsApp</a>
-<a class="btn" href="https://www.facebook.com/m.stevestarry">Facebook</a>
-<a class="btn" href="https://www.instagram.com/stevestarry1/">Instagram</a>
-<a class="btn" href="https://www.tiktok.com/@ministerstevestarry">TikTok</a>
-<a class="btn" href="https://youtube.com/@ministerstevestarry">YouTube</a>
-</section>
-
-<footer>
-<p>© 2026 Minister Steve Starry | Altar Sounds Records</p>
-<p>All rights reserved.</p>
-</footer>
 </body>
 </html>
