@@ -1,1 +1,56 @@
 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Steve Starry | Admin Dashboard</title>
+<style>
+body{font-family:Arial,sans-serif;background:#101827;color:white;margin:0;padding:20px}
+.container{max-width:850px;margin:auto}
+h1{color:#e8bd68}
+.card{background:#1e293b;padding:20px;margin:15px 0;border-radius:12px}
+input,textarea{width:100%;padding:12px;margin:8px 0;box-sizing:border-box;border-radius:6px;border:0}
+button{background:#d6a84b;color:#111;padding:12px 18px;border:0;border-radius:6px;font-weight:bold}
+a{color:#e8bd68}
+</style>
+</head>
+<body>
+<div class="container">
+<h1>STEVE STARRY</h1>
+<h2>Admin Dashboard</h2>
+<p>Welcome to your ministry website control panel.</p>
+
+<div class="card">
+<h3>Profile Information</h3>
+<input placeholder="Your name" value="Minister Steve Starry">
+<textarea placeholder="Your biography">Gospel Music Minister, Worshipper and Lover of God's Word. Founder of Altar Sounds Records.</textarea>
+<button onclick="alert('Profile editor ready. Saving requires website storage setup.')">Update Profile</button>
+</div>
+
+<div class="card">
+<h3>Music Management</h3>
+<input type="file" accept="audio/*">
+<button onclick="alert('Music upload requires storage setup.')">Upload Music</button>
+</div>
+
+<div class="card">
+<h3>Photo Management</h3>
+<input type="file" accept="image/*" multiple>
+<button onclick="alert('Photo upload requires storage setup.')">Upload Photos</button>
+</div>
+
+<div class="card">
+<h3>Video Management</h3>
+<input type="file" accept="video/*">
+<button onclick="alert('Video upload requires storage setup.')">Upload Videos</button>
+</div>
+
+<div class="card">
+<h3>Website</h3>
+<a href="index.html">Visit Main Website</a>
+</div>
+</div>
+</body>
+  </html>
+
