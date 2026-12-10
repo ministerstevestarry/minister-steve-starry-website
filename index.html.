@@ -95,6 +95,14 @@ footer a{color:#f5c542;text-decoration:none}
 <p>© 2026 Minister Steve Starry. All Rights Reserved.</p>
 <p>Raising Hearts to God Through Worship and Music.</p>
 </footer>
-
+<div style="text-align:center; padding:25px;">
+  <h3>Enjoyed connecting with Minister Steve Starry?</h3>
+  <p>Your review and support mean a lot to us.</p>
+  <a href="https://g.page/r/CXq8sRKrA2R5EBM/review"
+     target="_blank"
+     style="background:#d4af37; color:#000; padding:12px 22px; text-decoration:none; border-radius:6px;">
+     Leave a Google Review
+  </a>
+</div>
 </body>
 </html>
